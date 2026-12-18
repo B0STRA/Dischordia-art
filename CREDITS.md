@@ -5,6 +5,7 @@ Some art from this publication was sourced from the collection Chamomile Has Ill
 Alhazartfinds: https://www.fiverr.com/alhazartfinds
 Custin: https://www.fiverr.com/custin
 Deckydraws: https://www.fiverr.com/deckydraws
+Nelnes: https://www.fiverr.com/nelnes
 
 The art from Chamomile Has Illustrations was originally commissioned for the tabletop RPG Dark Lord: https://www.drivethrurpg.com/product/347930/Dark-Lord
 
@@ -13,4 +14,4 @@ You can discuss the art included at Chamomile's Discord: https://discord.gg/25hm
 ## Other art
 
 - Dark Prince.png — artist: TBD
-- SadistSatyr.png — artist: TBD
+- SadistSatyr.png — Nelnes, "Satyr Warrior" (Chamomile Has Illustrations)
