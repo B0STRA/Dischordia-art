@@ -13,5 +13,5 @@ You can discuss the art included at Chamomile's Discord: https://discord.gg/25hm
 
 ## Other art
 
-- Dark Prince.png — artist: TBD
+- Dark Prince.png — Custin, "Black Prince" (Chamomile Has Illustrations)
 - SadistSatyr.png — Nelnes, "Satyr Warrior" (Chamomile Has Illustrations)
